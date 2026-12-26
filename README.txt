@@ -1,3 +1,3 @@
 Campus Student Portal
 live link
-https://mohitiwt.page.gd/index.php
+https://msoni-iwt.page.gd/?i=1
